@@ -10,7 +10,7 @@
 
 **Framework:** Streamlit
 
-**Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn (confirm actual usage)
+**Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn ()
 
 **Project Type:** Machine Learning Classification
 
@@ -60,7 +60,7 @@ The main problem addressed by this project is:
 | Jupyter Notebook | Data analysis and experimentation |
 | Git & GitHub | Version control |
 
-*Confirm which libraries were actually used in the final implementation.*
+**
 
 ## 6. Project Workflow
 
@@ -173,7 +173,7 @@ After model training and evaluation, the selected model was saved as a pickle fi
 
 This allows the Streamlit application to load the trained model without training it again every time the application runs.
 
-The exact selected algorithm should be confirmed from the training code.
+The final saved pipeline uses Logistic Regression with preprocessing.
 
 ## 13. Streamlit Application
 
