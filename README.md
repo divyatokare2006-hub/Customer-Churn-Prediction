@@ -1,49 +1,44 @@
 # Customer Churn Prediction Using Machine Learning
 
+A machine learning classification project that predicts whether a customer is likely to discontinue a company's products or services. The project includes data preprocessing, exploratory data analysis, model training, evaluation, and an interactive Streamlit prediction application.
+
 ## 1. Project Overview
 
-**Project Name:** Customer Churn Prediction
-
-**Domain:** Machine Learning / Data Analytics
-
-**Programming Language:** Python
-
-**Framework:** Streamlit
-
-**Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn ()
-
-**Project Type:** Machine Learning Classification
+| Detail | Description |
+|---|---|
+| Project Name | Customer Churn Prediction |
+| Domain | Machine Learning / Data Analytics |
+| Programming Language | Python |
+| Framework | Streamlit |
+| Project Type | Machine Learning Classification |
+| Dataset | Customer Churn Dataset |
 
 ## 2. Introduction
 
-Customer Churn Prediction is a machine learning project designed to predict whether a customer is likely to stop using a company's products or services.
+Customer churn occurs when customers stop using a company's products or services. It can negatively affect business revenue and growth.
 
-Customer churn is a major challenge for businesses because losing existing customers can affect revenue and business growth.
+This project uses historical customer data and machine learning algorithms to identify customers who may be likely to churn.
 
-This project uses historical customer data and machine learning algorithms to identify customers who are likely to churn.
-
-The trained model is integrated into a Streamlit application where users can enter customer information and receive a churn prediction.
+A Streamlit application allows users to enter customer information and receive a churn prediction along with the predicted churn probability.
 
 ## 3. Problem Statement
 
 Businesses often struggle to identify customers who may discontinue their services.
 
-Without proper analysis, companies may fail to identify customers at risk of leaving.
-
 The main problem addressed by this project is:
 
-**How can machine learning help businesses identify customers who are likely to churn so that they can take appropriate retention measures?**
+**How can machine learning help businesses identify customers who are likely to churn so that appropriate customer retention strategies can be considered?**
 
 ## 4. Project Objectives
 
 - Understand customer data through data analysis.
 - Clean and preprocess the dataset.
 - Perform Exploratory Data Analysis (EDA).
-- Identify important patterns in customer behaviour.
+- Identify patterns in customer behaviour.
 - Train multiple machine learning classification models.
 - Evaluate and compare model performance.
-- Save the selected trained model.
-- Develop a user-friendly Streamlit application for predictions.
+- Save the trained prediction pipeline.
+- Develop a Streamlit application for interactive predictions.
 
 ## 5. Technologies Used
 
@@ -60,31 +55,39 @@ The main problem addressed by this project is:
 | Jupyter Notebook | Data analysis and experimentation |
 | Git & GitHub | Version control |
 
-**
-
 ## 6. Project Workflow
 
-Customer Dataset  
-↓  
-Data Cleaning  
-↓  
-Exploratory Data Analysis (EDA)  
-↓  
-Feature Engineering  
-↓  
-Train-Test Split  
-↓  
-Model Training  
-↓  
-Model Evaluation  
-↓  
-Model Selection and Saving  
-↓  
-Streamlit Prediction Application
+```text
+Customer Dataset
+       |
+       v
+  Data Cleaning
+       |
+       v
+Exploratory Data Analysis
+       |
+       v
+ Feature Engineering
+       |
+       v
+   Train-Test Split
+       |
+       v
+   Model Training
+       |
+       v
+  Model Evaluation
+       |
+       v
+Model Selection and Saving
+       |
+       v
+Streamlit Prediction App
+```
 
 ## 7. Dataset Description
 
-The project uses a customer churn dataset stored as:
+The project uses a customer churn dataset stored in:
 
 `customer_churn.csv`
 
@@ -92,26 +95,22 @@ The dataset contains customer-related information used to train a classification
 
 The target variable represents whether a customer churned or did not churn.
 
-The exact number of rows, columns, feature names and target encoding should be documented after checking the actual CSV file.
-
 ## 8. Data Preprocessing
 
 Data preprocessing prepares the dataset for machine learning.
 
-The workflow includes:
+The project workflow includes:
 
 - Checking missing values.
 - Checking duplicate records.
 - Understanding data types.
 - Handling categorical and numerical variables.
-- Preparing features and target variables.
+- Preparing feature and target variables.
 - Splitting the dataset into training and testing sets.
-
-Only the preprocessing steps actually implemented should be included in the final technical report.
 
 ## 9. Exploratory Data Analysis (EDA)
 
-EDA helps understand the dataset and identify useful patterns.
+Exploratory Data Analysis helps understand the dataset and identify patterns that may be useful for predicting customer churn.
 
 The analysis focuses on:
 
@@ -119,33 +118,27 @@ The analysis focuses on:
 - Churn and non-churn distribution.
 - Numerical feature distributions.
 - Relationships between customer attributes and churn.
-- Patterns that may help predict customer churn.
+- Patterns in customer behaviour.
 
 ## 10. Machine Learning Models
 
-Three classification algorithms were experimented with:
+Three classification algorithms were experimented with.
 
 ### A. Logistic Regression
 
-Logistic Regression is a supervised machine learning algorithm used for classification.
-
-It estimates the probability of a customer belonging to a particular class.
+A supervised machine learning algorithm used for classification. It estimates the probability of a customer belonging to a particular class.
 
 ### B. Decision Tree Classifier
 
-A Decision Tree makes predictions using a tree-like structure of conditions.
-
-It divides the dataset into smaller groups based on feature values.
+A classification algorithm that uses a tree-like structure of conditions to make predictions by splitting data based on feature values.
 
 ### C. Random Forest Classifier
 
-Random Forest is an ensemble learning algorithm that combines multiple decision trees to make predictions.
-
-It can capture more complex patterns than a single decision tree.
+An ensemble learning algorithm that combines multiple decision trees to make predictions.
 
 ## 11. Model Evaluation
 
-The following evaluation metrics were recorded during the project:
+The models were evaluated using the following performance metrics:
 
 | Metric | Logistic Regression | Decision Tree | Random Forest |
 |---|---:|---:|---:|
@@ -155,38 +148,42 @@ The following evaluation metrics were recorded during the project:
 | F1 Score | 67% | 100% | 50% |
 | ROC-AUC | 1.00 | 1.00 | 0.50 |
 
-### Understanding the Metrics
+### Understanding the Evaluation Metrics
 
-- **Accuracy:** Measures the percentage of correct predictions.
-- **Precision:** Measures how many predicted churn cases were actually churn cases.
-- **Recall:** Measures how many actual churn cases were correctly identified.
-- **F1 Score:** Combines precision and recall.
-- **ROC-AUC:** Measures the model's ability to distinguish between the two classes.
+- **Accuracy:** Percentage of correctly classified predictions.
+- **Precision:** How many predicted churn cases were actually churn cases.
+- **Recall:** How many actual churn cases were correctly identified.
+- **F1 Score:** Harmonic mean of precision and recall.
+- **ROC-AUC:** Measures how well a model distinguishes between the two classes.
 
-**Important observation:** The Decision Tree achieved perfect recorded scores. However, this does not automatically mean it is the best model. The results should be checked for data leakage, dataset size, class distribution and overfitting before claiming excellent real-world performance.
+### Important Observation
+
+The Decision Tree achieved perfect recorded evaluation scores. However, perfect scores do not automatically indicate strong real-world performance.
+
+The results should be investigated for possible data leakage, small dataset size, class distribution issues, and overfitting before drawing conclusions about model performance.
 
 ## 12. Model Saving
 
-After model training and evaluation, the selected model was saved as a pickle file:
+The trained prediction pipeline is saved as:
 
 `models/customer_churn_model.pkl`
 
-This allows the Streamlit application to load the trained model without training it again every time the application runs.
+The saved pipeline uses Logistic Regression with preprocessing.
 
-The final saved pipeline uses Logistic Regression with preprocessing.
+Pickle allows the Streamlit application to load the saved model without retraining it every time the application runs.
 
 ## 13. Streamlit Application
 
-A web application was developed using Streamlit.
+A web application was developed using Streamlit to make customer churn predictions interactive.
 
-The application allows users to:
+### Application Features
 
-1. Enter customer information.
-2. Submit the information for prediction.
-3. Receive the predicted customer churn status.
-4. View the churn probability.
+- Enter customer information.
+- Submit customer details for prediction.
+- View the predicted churn status.
+- View the predicted churn probability.
 
-### Sample Prediction Result
+### Sample Prediction
 
 **Prediction:** Customer is likely to CHURN.
 
@@ -219,22 +216,20 @@ Customer_Churn_Prediction/
 
 ## 15. Challenges Faced
 
-The project involved several important learning challenges:
+Some of the important learning areas in this project included:
 
 - Understanding and preparing customer data.
 - Performing data analysis and preprocessing.
 - Understanding different classification algorithms.
-- Comparing multiple models using evaluation metrics.
+- Comparing models using evaluation metrics.
 - Connecting the trained model with a Streamlit application.
-- Loading a saved model for real-time predictions.
-
-These are areas to discuss in an interview only if they reflect the actual work performed.
+- Loading a saved model for predictions.
 
 ## 16. Applications
 
-This project can be useful in:
+Customer churn prediction can be useful in:
 
-- Telecom companies.
+- Telecommunications.
 - Banking and financial services.
 - E-commerce platforms.
 - Subscription-based businesses.
@@ -252,11 +247,11 @@ This project can be useful in:
 
 ## 18. Conclusion
 
-The Customer Churn Prediction project demonstrates how machine learning can be used to identify customers who may discontinue a company's services.
+The Customer Churn Prediction project demonstrates how machine learning can be applied to identify customers who may discontinue a company's services.
 
-By using data preprocessing, exploratory data analysis, classification algorithms and a Streamlit application, the project provides an end-to-end demonstration of a basic machine learning workflow.
+Through data preprocessing, exploratory data analysis, classification algorithms, model evaluation, and a Streamlit application, the project demonstrates an end-to-end machine learning workflow.
 
-It also provides practical experience in Python programming, machine learning, model evaluation and application development.
+It also provides practical experience with Python programming, machine learning, model evaluation, and application development.
 
 ## 19. Resume Project Description
 
@@ -264,6 +259,12 @@ It also provides practical experience in Python programming, machine learning, m
 
 - Developed a machine learning classification project to predict customer churn.
 - Performed data preprocessing and exploratory data analysis.
-- Trained and evaluated Logistic Regression, Decision Tree and Random Forest models.
-- Compared model performance using accuracy, precision, recall, F1-score and ROC-AUC.
-- Integrated the trained model into a Streamlit application for interactive customer churn predictions.
+- Trained and evaluated Logistic Regression, Decision Tree, and Random Forest models.
+- Compared model performance using accuracy, precision, recall, F1-score, and ROC-AUC.
+- Integrated the trained prediction pipeline into a Streamlit application for interactive customer churn predictions.
+
+---
+
+**Author:** Divya Tokare
+
+**GitHub:** https://github.com/divyatokare2006-hub
